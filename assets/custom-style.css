@@ -11,6 +11,10 @@ body{
     font-weight: 500;
 }
 
+a{
+    text-decoration: none;
+}
+
 .btn{
     background-color: #B88E2F;
     color: #FFFFFF;
@@ -18,4 +22,5 @@ body{
     padding: 20px;
     min-width: 222px;
     display: inline-block;
+    text-align: center;
 }
