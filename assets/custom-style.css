@@ -15,4 +15,7 @@ body{
     background-color: #B88E2F;
     color: #FFFFFF;
     font-weight: 700;
+    padding: 20px;
+    min-width: 222px;
+    display: inline-block;
 }
