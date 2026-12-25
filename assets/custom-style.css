@@ -23,4 +23,5 @@ a{
     min-width: 222px;
     display: inline-block;
     text-align: center;
+    max-width: max-content;
 }
